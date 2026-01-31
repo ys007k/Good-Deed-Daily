@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Quest - Daily Missions</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="app-container">
+        <header class="header">
+            <div class="user-profile">
+                <div class="avatar-container">
+                    <div class="avatar-glow"></div>
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Aura" alt="Avatar" id="user-avatar">
+                </div>
+                <div class="user-stats">
+                    <h1 id="user-name">영광의 탐험가</h1>
+                    <div class="badge" id="level-badge">LV. 1</div>
+                </div>
+            </div>
+            <div class="aura-progress-container">
+                <div class="progress-info">
+                    <span>Aura (EXP)</span>
+                    <span id="exp-text">0 / 100</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" id="exp-bar" style="width: 0%"></div>
+                </div>
+            </div>
+        </header>
+
+        <section class="daily-mission-section">
+            <div class="section-header">
+                <h2>오늘의 미션</h2>
+                <span class="date" id="current-date">2026. 01. 30</span>
+            </div>
+
+            <div class="mission-list" id="mission-list">
+                <!-- Missions will be injected by JS -->
+                <div class="mission-skeleton">로딩 중...</div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="streak-counter">
+                <span class="icon">🔥</span>
+                <span id="streak-days">0</span>일 연속 달성 중
+            </div>
+        </footer>
+    </main>
+
+    <!-- Success Modal -->
+    <div class="modal" id="success-modal">
+        <div class="modal-content">
+            <div class="modal-icon">✨</div>
+            <h2>미션 완료!</h2>
+            <p>Aura가 20 상승했습니다.</p>
+            <button id="close-modal">계속하기</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
